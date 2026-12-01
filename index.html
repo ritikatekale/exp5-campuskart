@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusKart</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 font-sans">
+
+  <!-- NAVBAR -->
+  <nav class="bg-indigo-950 text-white px-6 py-3 flex justify-between items-center">
+    <h1 class="text-xl font-bold">Campus<span class="text-amber-400">Kart</span></h1>
+    <div class="flex gap-4 text-sm">
+      <a href="#products" class="hover:text-amber-400">Shop</a>
+      <a href="#" class="hover:text-amber-400">Cart (0)</a>
+    </div>
+  </nav>
+
+  <!-- BANNER -->
+  <header class="bg-indigo-600 text-white px-8 py-16 flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
+    <div>
+      <h2 class="text-4xl md:text-5xl font-bold mb-3">College Sale</h2>
+      <p class="mb-5">Up to 50% off on bags, books and more</p>
+      <a href="#products" class="inline-block bg-amber-400 text-indigo-950 font-bold px-5 py-2 rounded hover:bg-amber-500">Shop Now</a>
+    </div>
+    <div class="bg-amber-400 text-indigo-950 text-2xl font-bold w-48 h-32 flex items-center justify-center rounded-lg">
+      50% OFF
+    </div>
+  </header>
+
+  <!-- WHY SHOP WITH US -->
+  <section class="grid grid-cols-1 md:grid-cols-3 gap-4 p-6 text-center">
+    <div class="bg-white p-4 rounded shadow">
+      <h3 class="font-bold text-indigo-600">Free</h3>
+      <p class="text-sm text-gray-500">Delivery</p>
+    </div>
+    <div class="bg-white p-4 rounded shadow">
+      <h3 class="font-bold text-indigo-600">7-Day</h3>
+      <p class="text-sm text-gray-500">Returns</p>
+    </div>
+    <div class="bg-white p-4 rounded shadow">
+      <h3 class="font-bold text-indigo-600">COD</h3>
+      <p class="text-sm text-gray-500">Available</p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 p-6">
+
+    <div class="bg-white p-4 rounded-lg shadow">
+      <div class="bg-indigo-100 text-indigo-600 text-2xl font-bold h-28 flex items-center justify-center rounded mb-3">Backpack</div>
+      <h3 class="font-bold text-sm">Backpack</h3>
+      <p class="text-sm font-bold">Rs. 799 <span class="line-through text-gray-400 font-normal">1299</span></p>
+      <button class="w-full bg-indigo-600 text-white text-sm font-bold py-2 rounded mt-3 hover:bg-indigo-800">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-lg shadow">
+      <div class="bg-indigo-100 text-indigo-600 text-2xl font-bold h-28 flex items-center justify-center rounded mb-3">Notebooks</div>
+      <h3 class="font-bold text-sm">Notebook Set</h3>
+      <p class="text-sm font-bold">Rs. 199 <span class="line-through text-gray-400 font-normal">299</span></p>
+      <button class="w-full bg-indigo-600 text-white text-sm font-bold py-2 rounded mt-3 hover:bg-indigo-800">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-lg shadow">
+      <div class="bg-indigo-100 text-indigo-600 text-2xl font-bold h-28 flex items-center justify-center rounded mb-3">Bottle</div>
+      <h3 class="font-bold text-sm">Water Bottle</h3>
+      <p class="text-sm font-bold">Rs. 349 <span class="line-through text-gray-400 font-normal">499</span></p>
+      <button class="w-full bg-indigo-600 text-white text-sm font-bold py-2 rounded mt-3 hover:bg-indigo-800">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-lg shadow">
+      <div class="bg-indigo-100 text-indigo-600 text-2xl font-bold h-28 flex items-center justify-center rounded mb-3">Earphones</div>
+      <h3 class="font-bold text-sm">Earphones</h3>
+      <p class="text-sm font-bold">Rs. 599 <span class="line-through text-gray-400 font-normal">999</span></p>
+      <button class="w-full bg-indigo-600 text-white text-sm font-bold py-2 rounded mt-3 hover:bg-indigo-800">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-lg shadow">
+      <div class="bg-indigo-100 text-indigo-600 text-2xl font-bold h-28 flex items-center justify-center rounded mb-3">Calculator</div>
+      <h3 class="font-bold text-sm">Scientific Calculator</h3>
+      <p class="text-sm font-bold">Rs. 549 <span class="line-through text-gray-400 font-normal">799</span></p>
+      <button class="w-full bg-indigo-600 text-white text-sm font-bold py-2 rounded mt-3 hover:bg-indigo-800">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-lg shadow">
+      <div class="bg-indigo-100 text-indigo-600 text-2xl font-bold h-28 flex items-center justify-center rounded mb-3">Pen Set</div>
+      <h3 class="font-bold text-sm">Gel Pen Set</h3>
+      <p class="text-sm font-bold">Rs. 99 <span class="line-through text-gray-400 font-normal">149</span></p>
+      <button class="w-full bg-indigo-600 text-white text-sm font-bold py-2 rounded mt-3 hover:bg-indigo-800">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-lg shadow">
+      <div class="bg-indigo-100 text-indigo-600 text-2xl font-bold h-28 flex items-center justify-center rounded mb-3">Lunch Box</div>
+      <h3 class="font-bold text-sm">Steel Lunch Box</h3>
+      <p class="text-sm font-bold">Rs. 299 <span class="line-through text-gray-400 font-normal">449</span></p>
+      <button class="w-full bg-indigo-600 text-white text-sm font-bold py-2 rounded mt-3 hover:bg-indigo-800">Add to Cart</button>
+    </div>
+
+    <div class="bg-white p-4 rounded-lg shadow">
+      <div class="bg-indigo-100 text-indigo-600 text-2xl font-bold h-28 flex items-center justify-center rounded mb-3">Pen Drive</div>
+      <h3 class="font-bold text-sm">64GB Pen Drive</h3>
+      <p class="text-sm font-bold">Rs. 449 <span class="line-through text-gray-400 font-normal">699</span></p>
+      <button class="w-full bg-indigo-600 text-white text-sm font-bold py-2 rounded mt-3 hover:bg-indigo-800">Add to Cart</button>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-indigo-950 text-white text-center text-xs py-6">
+    <p>&copy; 2026 CampusKart</p>
+    <div class="flex justify-center gap-4 mt-2">
+      <a href="#" class="hover:text-amber-400">About</a>
+      <a href="#" class="hover:text-amber-400">Contact</a>
+    </div>
+  </footer>
+
+</body>
+</html>
